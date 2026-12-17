@@ -1,0 +1,32 @@
+Settings: inflation = CPI, output gap = unemployment gap (Okun's law), Okun = 2, u* smoothing = 10000, inflation target = 2%
+
+Estimated reaction function, 1997Q3 to 2008Q3 (n = 45, R^2 = 0.901)
+  i_t = c + rho * i_(t-1) + b_pi * pi_t + b_y * gap_t + e_t   (Newey-West SEs, 4 lags)
+    c         0.276   (se 0.359, t =  0.77)
+    rho       0.931   (se 0.079, t = 11.86)
+    b_pi     -0.006   (se 0.072, t = -0.09)
+    b_y       0.079   (se 0.159, t =  0.49)
+  Long-run response (coefficient / (1 - rho)), delta-method SEs:
+    intercept     4.012   (se 2.271)
+    beta_pi      -0.089   (se 1.003)
+    beta_y        1.143   (se 1.586)
+  Taylor principle (beta_pi > 1): NOT satisfied
+  Warning: a long-run response has the wrong sign. Inflation and the output gap
+  moved too little in this sample to pin down the MPC's reaction, so the
+  estimated rule is left off the chart (use --show-estimated to force it).
+
+Episodes where Bank Rate sat more than 1pp from the classic rule:
+ start    end  quarters   verdict  avg_gap_pp  largest_gap_pp
+2000Q1 2001Q4         8 too tight        2.64            3.67
+2002Q2 2002Q3         2 too tight        1.44            1.48
+2008Q2 2015Q1        28 too loose       -3.66           -6.21
+2015Q4 2020Q3        20 too loose       -3.55           -5.72
+2021Q1 2024Q1        13 too loose       -7.94          -14.94
+2025Q2 2026Q1         4 too loose       -1.60           -2.03
+
+Snapshot from the latest data
+  Bank Rate:  4.00%  (as of 03 Dec 2026)
+  Inflation:  3.6%  (CPI, Oct 2026)
+  Output gap: -0.26%  (unemployment 4.6% (Aug 2026) vs trend 4.5%)
+  Classic Taylor rule (r* = 2):         6.27%   (-2.27pp vs Bank Rate)
+  Taylor rule with r* = 0.5:           4.77%   (-0.77pp vs Bank Rate)
