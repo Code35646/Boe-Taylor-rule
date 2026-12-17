@@ -1,5 +1,11 @@
 # Bank of England Taylor rule tracker
+## Prediction log
 
+| MPC decision | Model call | Classic rule (r* = 2%) | Low r* rule (0.5%) | Actual decision |
+|---|---|---|---|---|
+| 17 Dec 2026 | Hike to 4.25%, split vote | 6.27% before, 6.22% after Nov CPI | 4.77% before, 4.72% after | Hold at 4%, 5-4 vote (4 for a hike to 4.25%) |
+
+The model called the split but not the hold. Falling energy prices eased the inflation outlook, and the MPC chose not to raise rates at back-to-back meetings. Rerun with November CPI (3.6%, unchanged) and unemployment of 4.7%, both rules still sit above Bank Rate going into the February meeting.
 Where "should" Bank Rate be? This project pulls UK inflation, unemployment and GDP from the ONS, and Bank Rate from the Bank of England, then compares the MPC's actual decisions since 2000 with what a Taylor rule would have set.
 
 ## The Taylor rule
