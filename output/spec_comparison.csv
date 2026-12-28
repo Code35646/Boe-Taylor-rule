@@ -1,0 +1,55 @@
+specification,coefficients,inflation,gap,r_star,rmse_pre2009,bias_pre2009,n_pre2009,rmse_post2022,bias_post2022,n_post2022,rmse_all,bias_all,n_all
+"Taylor 1999, CPI, unemployment gap, r* 2%",Taylor 1999,cpi,unemp,2.0,1.886,-0.684,46,7.627,4.872,19,4.406,0.979,66
+"Taylor 1999, core CPI, unemployment gap, r* 2%",Taylor 1999,core,unemp,2.0,2.001,-1.454,46,5.192,3.885,19,3.252,0.124,66
+"Taylor 1993, CPI, unemployment gap, r* 2%",Taylor 1993,cpi,unemp,2.0,2.021,-1.082,46,7.451,4.89,19,4.367,0.714,66
+"Taylor 1999, CPI, real-time HP gap, r* 2%",Taylor 1999,cpi,hp_onesided,2.0,2.064,-1.672,46,7.392,5.04,19,4.325,0.274,66
+"Taylor 1993, CPI, real-time HP gap, r* 2%",Taylor 1993,cpi,hp_onesided,2.0,2.098,-1.576,46,7.338,4.974,19,4.315,0.362,66
+"Taylor 1993, CPI, HP GDP gap, r* 2%",Taylor 1993,cpi,hp,2.0,2.185,-1.247,46,7.342,4.915,19,4.358,0.593,66
+"Taylor 1993, core CPI, unemployment gap, r* 2%",Taylor 1993,core,unemp,2.0,2.292,-1.853,46,5.023,3.904,19,3.312,-0.141,66
+"Taylor 1999, CPI, HP GDP gap, r* 2%",Taylor 1999,cpi,hp,2.0,2.297,-1.014,46,7.4,4.922,19,4.414,0.737,66
+"Taylor 1999, core CPI, HP GDP gap, r* 2%",Taylor 1999,core,hp,2.0,2.353,-1.785,46,4.938,3.935,19,3.299,-0.118,66
+"Inflation hawk, CPI, unemployment gap, r* 2%",Inflation hawk,cpi,unemp,2.0,2.375,-1.206,46,9.599,6.479,19,5.547,1.093,66
+"Taylor 1993, core CPI, HP GDP gap, r* 2%",Taylor 1993,core,hp,2.0,2.418,-2.018,46,4.903,3.929,19,3.318,-0.262,66
+"Inflation hawk, CPI, real-time HP gap, r* 2%",Inflation hawk,cpi,hp_onesided,2.0,2.423,-1.7,46,9.488,6.563,19,5.486,0.741,66
+"Taylor 1999, CPI, unemployment gap, r* 1%",Taylor 1999,cpi,unemp,1.0,2.434,-1.684,46,7.031,3.872,19,4.296,-0.021,66
+"Inflation hawk, CPI, HP GDP gap, r* 2%",Inflation hawk,cpi,hp,2.0,2.548,-1.371,46,9.49,6.504,19,5.537,0.972,66
+"Taylor 1993, core CPI, real-time HP gap, r* 2%",Taylor 1993,core,hp_onesided,2.0,2.603,-2.347,46,4.92,3.988,19,3.419,-0.493,66
+"Taylor 1999, core CPI, real-time HP gap, r* 2%",Taylor 1999,core,hp_onesided,2.0,2.668,-2.443,46,4.97,4.053,19,3.494,-0.581,66
+"Taylor 1993, CPI, unemployment gap, r* 1%",Taylor 1993,cpi,unemp,1.0,2.692,-2.082,46,6.836,3.89,19,4.318,-0.286,66
+"Inflation hawk, core CPI, unemployment gap, r* 2%",Inflation hawk,core,unemp,2.0,2.704,-2.234,46,6.416,5.163,19,4.121,-0.048,66
+"Taylor 1999, CPI, unemployment gap, r* 0.5%",Taylor 1999,cpi,unemp,0.5,2.803,-2.184,46,6.768,3.372,19,4.327,-0.521,66
+"Taylor 1999, core CPI, unemployment gap, r* 1%",Taylor 1999,core,unemp,1.0,2.813,-2.454,46,4.493,2.885,19,3.366,-0.876,66
+"Inflation hawk, core CPI, HP GDP gap, r* 2%",Inflation hawk,core,hp,2.0,2.836,-2.399,46,6.298,5.188,19,4.126,-0.169,66
+"Taylor 1993, CPI, HP GDP gap, r* 1%",Taylor 1993,cpi,hp,1.0,2.876,-2.247,46,6.713,3.915,19,4.337,-0.407,66
+"Taylor 1999, CPI, HP GDP gap, r* 1%",Taylor 1999,cpi,hp,1.0,2.882,-2.014,46,6.776,3.922,19,4.36,-0.263,66
+"Taylor 1993, CPI, real-time HP gap, r* 1%",Taylor 1993,cpi,hp_onesided,1.0,2.925,-2.576,46,6.701,3.974,19,4.347,-0.638,66
+"Taylor 1999, CPI, real-time HP gap, r* 1%",Taylor 1999,cpi,hp_onesided,1.0,2.933,-2.672,46,6.75,4.04,19,4.377,-0.726,66
+"Inflation hawk, CPI, unemployment gap, r* 1%",Inflation hawk,cpi,unemp,1.0,3.009,-2.206,46,8.954,5.479,19,5.439,0.093,66
+"Inflation hawk, core CPI, real-time HP gap, r* 2%",Inflation hawk,core,hp_onesided,2.0,3.025,-2.728,46,6.316,5.247,19,4.227,-0.4,66
+"Taylor 1993, CPI, unemployment gap, r* 0.5%",Taylor 1993,cpi,unemp,0.5,3.095,-2.582,46,6.565,3.39,19,4.379,-0.786,66
+"Taylor 1993, core CPI, unemployment gap, r* 1%",Taylor 1993,core,unemp,1.0,3.155,-2.853,46,4.293,2.904,19,3.5,-1.141,66
+"Taylor 1999, core CPI, HP GDP gap, r* 1%",Taylor 1999,core,hp,1.0,3.179,-2.785,46,4.185,2.935,19,3.481,-1.118,66
+"Inflation hawk, CPI, HP GDP gap, r* 1%",Inflation hawk,cpi,hp,1.0,3.2,-2.371,46,8.835,5.504,19,5.451,-0.028,66
+"Inflation hawk, CPI, real-time HP gap, r* 1%",Inflation hawk,cpi,hp_onesided,1.0,3.205,-2.7,46,8.826,5.563,19,5.442,-0.259,66
+"Taylor 1999, CPI, HP GDP gap, r* 0.5%",Taylor 1999,cpi,hp,0.5,3.251,-2.514,46,6.499,3.422,19,4.419,-0.763,66
+"Taylor 1999, core CPI, unemployment gap, r* 0.5%",Taylor 1999,core,unemp,0.5,3.259,-2.954,46,4.189,2.385,19,3.529,-1.376,66
+"Taylor 1993, CPI, HP GDP gap, r* 0.5%",Taylor 1993,cpi,hp,0.5,3.281,-2.747,46,6.435,3.415,19,4.412,-0.907,66
+"Taylor 1993, core CPI, HP GDP gap, r* 1%",Taylor 1993,core,hp,1.0,3.299,-3.018,46,4.146,2.929,19,3.54,-1.262,66
+"Taylor 1993, CPI, real-time HP gap, r* 0.5%",Taylor 1993,cpi,hp_onesided,0.5,3.374,-3.076,46,6.417,3.474,19,4.448,-1.138,66
+"Inflation hawk, CPI, unemployment gap, r* 0.5%",Inflation hawk,cpi,unemp,0.5,3.393,-2.706,46,8.657,4.979,19,5.453,-0.407,66
+"Taylor 1999, CPI, real-time HP gap, r* 0.5%",Taylor 1999,cpi,hp_onesided,0.5,3.395,-3.172,46,6.464,3.54,19,4.487,-1.226,66
+"Taylor 1993, core CPI, real-time HP gap, r* 1%",Taylor 1993,core,hp_onesided,1.0,3.531,-3.347,46,4.151,2.988,19,3.698,-1.493,66
+"Inflation hawk, core CPI, unemployment gap, r* 1%",Inflation hawk,core,unemp,1.0,3.575,-3.234,46,5.642,4.163,19,4.252,-1.048,66
+"Inflation hawk, CPI, HP GDP gap, r* 0.5%",Inflation hawk,cpi,hp,0.5,3.586,-2.871,46,8.532,5.004,19,5.476,-0.528,66
+"Taylor 1999, core CPI, real-time HP gap, r* 1%",Taylor 1999,core,hp_onesided,1.0,3.606,-3.443,46,4.194,3.053,19,3.79,-1.581,66
+"Taylor 1993, core CPI, unemployment gap, r* 0.5%",Taylor 1993,core,unemp,0.5,3.614,-3.353,46,3.972,2.404,19,3.694,-1.641,66
+"Taylor 1999, core CPI, HP GDP gap, r* 0.5%",Taylor 1999,core,hp,0.5,3.625,-3.285,46,3.851,2.435,19,3.672,-1.618,66
+"Inflation hawk, CPI, real-time HP gap, r* 0.5%",Inflation hawk,cpi,hp_onesided,0.5,3.636,-3.2,46,8.519,5.063,19,5.488,-0.759,66
+"Inflation hawk, core CPI, HP GDP gap, r* 1%",Inflation hawk,core,hp,1.0,3.72,-3.399,46,5.503,4.188,19,4.285,-1.169,66
+"Taylor 1993, core CPI, HP GDP gap, r* 0.5%",Taylor 1993,core,hp,0.5,3.762,-3.518,46,3.809,2.429,19,3.748,-1.762,66
+"Inflation hawk, core CPI, real-time HP gap, r* 1%",Inflation hawk,core,hp_onesided,1.0,3.95,-3.728,46,5.514,4.247,19,4.435,-1.4,66
+"Taylor 1993, core CPI, real-time HP gap, r* 0.5%",Taylor 1993,core,hp_onesided,0.5,4.008,-3.847,46,3.806,2.488,19,3.927,-1.993,66
+"Inflation hawk, core CPI, unemployment gap, r* 0.5%",Inflation hawk,core,unemp,0.5,4.033,-3.734,46,5.284,3.663,19,4.402,-1.548,66
+"Taylor 1999, core CPI, real-time HP gap, r* 0.5%",Taylor 1999,core,hp_onesided,0.5,4.086,-3.943,46,3.846,2.553,19,4.025,-2.081,66
+"Inflation hawk, core CPI, HP GDP gap, r* 0.5%",Inflation hawk,core,hp,0.5,4.182,-3.899,46,5.133,3.688,19,4.448,-1.669,66
+"Inflation hawk, core CPI, real-time HP gap, r* 0.5%",Inflation hawk,core,hp_onesided,0.5,4.425,-4.228,46,5.138,3.747,19,4.617,-1.9,66

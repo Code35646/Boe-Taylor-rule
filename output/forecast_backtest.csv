@@ -1,0 +1,17 @@
+rule,model,forecasts,rmse_pp,vs_random_walk,direction_hit_rate,dm_vs_random_walk
+"Classic (CPI, unemployment gap, r* 2%)",Random walk (no change),47,0.54,1.0,0.362,
+"Classic (CPI, unemployment gap, r* 2%)",Momentum only,47,0.402,0.745,0.553,1.665
+"Classic (CPI, unemployment gap, r* 2%)",Rule gap only,47,0.557,1.032,0.34,-0.376
+"Classic (CPI, unemployment gap, r* 2%)",Rule gap + momentum + rule change,47,0.423,0.783,0.702,1.573
+"Taylor 1999 (CPI, unemployment gap, r* 2%)",Random walk (no change),47,0.54,1.0,0.362,
+"Taylor 1999 (CPI, unemployment gap, r* 2%)",Momentum only,47,0.402,0.745,0.553,1.665
+"Taylor 1999 (CPI, unemployment gap, r* 2%)",Rule gap only,47,0.55,1.018,0.362,-0.244
+"Taylor 1999 (CPI, unemployment gap, r* 2%)",Rule gap + momentum + rule change,47,0.423,0.784,0.574,1.449
+"Real-time (CPI, one-sided HP gap, r* 1%)",Random walk (no change),47,0.54,1.0,0.362,
+"Real-time (CPI, one-sided HP gap, r* 1%)",Momentum only,47,0.402,0.745,0.553,1.665
+"Real-time (CPI, one-sided HP gap, r* 1%)",Rule gap only,47,0.519,0.962,0.383,0.334
+"Real-time (CPI, one-sided HP gap, r* 1%)",Rule gap + momentum + rule change,47,0.457,0.847,0.553,1.332
+"Best fit (Taylor 1999, core CPI, unemployment gap, r* 2%)",Random walk (no change),47,0.54,1.0,0.362,
+"Best fit (Taylor 1999, core CPI, unemployment gap, r* 2%)",Momentum only,47,0.402,0.745,0.553,1.665
+"Best fit (Taylor 1999, core CPI, unemployment gap, r* 2%)",Rule gap only,47,0.542,1.004,0.298,-0.067
+"Best fit (Taylor 1999, core CPI, unemployment gap, r* 2%)",Rule gap + momentum + rule change,47,0.39,0.721,0.574,1.742
